@@ -12,11 +12,11 @@ keywords = ["ios", "cryptography", "backup"]
 categories = ["cryptography", "security", "database"]
 
 [dependencies]
-aes = "0.9.1"
-plist = "1.10.3"
+aes = "0.9.4"
+plist = "1.11.1"
 aes-kw = "0.3.1"
 pbkdf2 = { version = "0.13.0", features = ["hmac"] }
 rusqlite = { version = "0.44.0", features = ["bundled", "blob"] }
 cbc = "0.2.1"
 sha1 = "0.11.0"
-sha2 = "0.11.1"
+sha2 = "0.11.3"
